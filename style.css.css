@@ -1,0 +1,195 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    background:#f8fafc;
+    color:#333;
+}
+
+header{
+    background:#0f172a;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:600;
+}
+
+nav a:hover{
+    color:#22c55e;
+}
+
+.hero{
+    height:85vh;
+    background:linear-gradient(rgba(0,0,0,.6),
+    rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1487754180451-c456f719a1fc");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content{
+    width:70%;
+}
+
+.hero h2{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin-bottom:25px;
+}
+
+.btn{
+    background:#22c55e;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:6px;
+}
+
+.estadisticas{
+    display:flex;
+    justify-content:space-around;
+    padding:50px;
+    background:white;
+    text-align:center;
+}
+
+.estadisticas h3{
+    font-size:2rem;
+    color:#14532d;
+}
+
+.productos,
+.nuevos,
+.contacto{
+    padding:80px 10%;
+}
+
+.productos h2,
+.nuevos h2,
+.contacto h2,
+.ofertas h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+}
+
+.card h3,
+.card p,
+.card span{
+    margin:15px;
+}
+
+.card span{
+    color:red;
+    font-weight:bold;
+    font-size:20px;
+}
+
+.empresa{
+    background:#e2e8f0;
+    display:flex;
+    gap:30px;
+    padding:80px 10%;
+}
+
+.info{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+
+.ofertas{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:80px 10%;
+}
+
+.promo{
+    background:#1e293b;
+    padding:25px;
+    border-radius:12px;
+    margin:20px auto;
+    max-width:700px;
+}
+
+.contacto form{
+    max-width:700px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contacto input,
+.contacto textarea{
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.contacto textarea{
+    height:150px;
+}
+
+.contacto button{
+    background:#22c55e;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
